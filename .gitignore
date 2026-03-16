@@ -1,0 +1,12 @@
+node_modules
+dist
+.env
+*.log
+backend/uploads/*
+backend/outputs/*
+backend/temp/*
+backend/data/*
+!backend/uploads/.gitkeep
+!backend/outputs/.gitkeep
+!backend/temp/.gitkeep
+!backend/data/.gitkeep
